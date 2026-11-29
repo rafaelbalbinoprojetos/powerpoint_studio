@@ -7,3 +7,4 @@ video/projetos/*/frames/
 video/projetos/*/saida/
 video/projetos/*/panels/
 __pycache__/
+video/projetos/*/build/
