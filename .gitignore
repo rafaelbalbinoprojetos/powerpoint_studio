@@ -2,3 +2,8 @@ node_modules/
 .DS_Store
 Thumbs.db
 *.log
+video/.venv/
+video/projetos/*/frames/
+video/projetos/*/saida/
+video/projetos/*/panels/
+__pycache__/

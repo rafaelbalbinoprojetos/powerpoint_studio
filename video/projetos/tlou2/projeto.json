@@ -1,0 +1,218 @@
+{
+  "titulo": "The Last of Us Parte II",
+  "canal": "QUE TREM É ESSE?",
+  "fonte": {
+    "audio": "D:/PROJETOS EPICBYTE/TUDO EM 1 MINUTO/obras/THE LAST OF US PARTE II/audio/THE LAST OF US PARTE II - audio v1.mp3",
+    "transcricao": "D:/PROJETOS EPICBYTE/TUDO EM 1 MINUTO/storage/projects/the-last-of-us-parte-ii-jogo/synchronization/transcript.json",
+    "roteiro": "D:/PROJETOS EPICBYTE/TUDO EM 1 MINUTO/storage/projects/the-last-of-us-parte-ii-jogo/script/script_v1.txt",
+    "paginas": [
+      "D:/PROJETOS EPICBYTE/TUDO EM 1 MINUTO/obras/THE LAST OF US PARTE II/imagens/THE LAST OF US PARTE II - sketchnote pagina 01 horizontal v1.png",
+      "D:/PROJETOS EPICBYTE/TUDO EM 1 MINUTO/obras/THE LAST OF US PARTE II/imagens/THE LAST OF US PARTE II - sketchnote pagina 02 horizontal v1.png",
+      "D:/PROJETOS EPICBYTE/TUDO EM 1 MINUTO/obras/THE LAST OF US PARTE II/imagens/THE LAST OF US PARTE II - sketchnote pagina 03 horizontal v1.png",
+      "D:/PROJETOS EPICBYTE/TUDO EM 1 MINUTO/obras/THE LAST OF US PARTE II/imagens/THE LAST OF US PARTE II - sketchnote pagina 04 horizontal v1.png",
+      "D:/PROJETOS EPICBYTE/TUDO EM 1 MINUTO/obras/THE LAST OF US PARTE II/imagens/THE LAST OF US PARTE II - sketchnote pagina 05 horizontal v1.png"
+    ]
+  },
+  "video": {"w": 1920, "h": 1080, "fps": 30},
+  "tema": {"acento": "#e8b04a", "sangue": "#c8423b", "papel": "#efe8da"},
+  "capitulos": [
+    {"t": 0, "nome": "Abertura"},
+    {"t": 20.4, "nome": "Jackson"},
+    {"t": "Seattle vira@84", "nome": "Seattle"},
+    {"t": "Agora, a gente vive@164", "nome": "Abby"},
+    {"t": "Tempo depois@261", "nome": "A fazenda"},
+    {"t": "Santa Bárbara tem@289", "nome": "Santa Bárbara"},
+    {"t": 349.6, "nome": "O que fica"},
+    {"t": "Mas vamos fechar@403", "nome": "Bastidores"},
+    {"t": "No fim das contas@502", "nome": "Final"}
+  ],
+  "cenas": [
+    {"t": 0, "tipo": "impacto", "fundo": "p1-12", "linhas": [{"txt": "Hoje não é dia"}, {"txt": "de *risada*.", "at": "de risada@1"}]},
+    {"t": 4.1, "tipo": "cheio", "quadro": "p1-02", "kicker": "dlim… dlim…", "transicao": "fade", "zoom": "in"},
+    {"t": 6.9, "tipo": "quadro", "quadro": "p1-01", "transicao": "empurra", "lado": "centro"},
+    {"t": "The Last of Us@9", "tipo": "titulo", "fundo": "p1-06", "titulo": "THE LAST OF US", "sub": "PARTE II", "transicao": "flash"},
+    {"t": "E depois te obriga@15", "tipo": "impacto", "fundo": "p1-05", "linhas": [{"txt": "Pega o que você ama…"}, {"txt": "…e *parte ao meio*.", "racha": true}], "transicao": "fade"},
+
+    {"t": 20.4, "tipo": "capitulo", "num": "01", "nome": "JACKSON", "sub": "A mentira e a queda", "fundo": "p1-06"},
+    {"t": "Neve, rotina@23", "tipo": "quadro", "quadro": "p1-06", "kicker": "Neve · rotina · patrulha", "titulo": "Joel e Ellie *tentam viver*", "lado": "dir"},
+    {"t": "aquela sensação@27", "tipo": "quadro", "quadro": "p1-14", "titulo": "“Talvez *dê certo*.”", "lado": "esq", "transicao": "empurra"},
+    {"t": "Joel confessa@31", "tipo": "quadro", "quadro": "p1-03", "kicker": "A confissão", "titulo": "O que Joel fez *no hospital*", "lado": "dir", "tom": "frio"},
+    {"t": "E a gente sente@34", "tipo": "quadro", "quadro": "p1-05", "titulo": "Um peso que *não sai do peito*", "lado": "esq", "zoom": "in"},
+    {"t": "Numa patrulha@38", "tipo": "duo", "quadros": ["p1-07", "p1-08"], "rotulos": ["Ellie & Dina", "Joel & Tommy"], "transicao": "fade"},
+    {"t": "No meio dessa@42", "tipo": "cheio", "quadro": "p1-08", "kicker": "Tempestade + infectados", "zoom": "esq", "transicao": "whip"},
+    {"t": "surge Abby@45", "tipo": "quadro", "quadro": "p1-10", "nome": "ABBY", "funcao": "fortona · apavorada · correndo de uma horda", "lado": "dir", "transicao": "flash"},
+    {"t": "Joel e Tommy salvam@50", "tipo": "quadro", "quadro": "p1-09", "titulo": "Até aí, *tudo certo*.", "lado": "esq"},
+    {"t": "Não tá, não@52", "tipo": "impacto", "linhas": [{"txt": "*Não tá, não.*"}], "tremor": true, "transicao": "corte"},
+    {"t": "Abby leva eles@55", "tipo": "quadro", "quadro": "p1-09", "kicker": "O abrigo", "titulo": "O grupo dela *cerca*", "lado": "dir", "zoom": "in"},
+    {"t": "fecha a porta@57", "tipo": "cheio", "quadro": "p1-10", "titulo": "…e o que acontece ali *muda tudo*.", "zoom": "in", "tom": "frio", "transicao": "corte"},
+    {"t": "Joel é morto@61", "tipo": "cheio", "quadro": "p1-11", "tom": "sangue", "zoom": "lento", "transicao": "flash"},
+    {"t": "O impacto, gente@66", "tipo": "cheio", "quadro": "p1-12", "titulo": "O mundo de Ellie *desaba*.", "zoom": "in", "transicao": "fade"},
+    {"t": "Abby poupa Ellie@71", "tipo": "quadro", "quadro": "p1-10", "titulo": "Poupa Ellie e Tommy… *e vai embora*.", "lado": "esq", "tom": "frio"},
+    {"t": "Por quê@74", "tipo": "impacto", "linhas": [{"txt": "*Por quê?*"}], "transicao": "corte"},
+    {"t": "Guardou essa pergunta@75", "tipo": "quadro", "quadro": "p1-13", "titulo": "Guarda essa pergunta. Ela vira *a faca* da história.", "lado": "dir", "zoom": "in"},
+
+    {"t": "Ellie não consegue seguir@79", "tipo": "quadro", "quadro": "p1-13", "titulo": "Ellie *vai atrás*.", "lado": "esq", "zoom": "in", "tom": "sangue"},
+    {"t": "Dina vai com ela@82", "tipo": "quadro", "quadro": "p1-14", "titulo": "Dina vai *com ela*.", "lado": "dir", "transicao": "empurra"},
+    {"t": "Seattle vira@84", "tipo": "capitulo", "num": "02", "nome": "SEATTLE", "sub": "O tabuleiro de guerra", "fundo": "p1-16"},
+    {"t": "WLF de um lado@86", "tipo": "lista", "estilo": "cards", "titulo": "Seattle", "fundo": "p1-16", "itens": [
+      {"txt": "WLF", "sub": "os Lobos", "quadro": "p1-16", "at": "WLF de um lado@86"},
+      {"txt": "Serafitas", "sub": "os Cicatrizes", "quadro": "p3-06", "at": "Serafitas do outro@86"},
+      {"txt": "Infectados", "sub": "no meio de tudo", "quadro": "p3-14", "at": "monstros no meio@86"}
+    ]},
+    {"t": "e a raiva guiando@90", "tipo": "impacto", "fundo": "p1-13", "linhas": [{"txt": "E a *raiva* guiando cada passo."}], "transicao": "fade"},
+    {"t": "Dia 1, Ellie@93", "tipo": "dia", "num": "1", "fundo": "p2-07"},
+    {"t": "Acha a TV@96", "tipo": "quadro", "quadro": "p2-07", "kicker": "A caçada", "titulo": "A turma da Abby *está espalhada*", "lado": "dir"},
+    {"t": "Ela cai em armadilhas@100", "tipo": "lista", "estilo": "tags", "fundo": "p2-03", "itens": [
+      {"txt": "Armadilhas", "at": "armadilhas@100"}, {"txt": "Cães", "at": "enfrenta cães@100"}, {"txt": "Emboscadas", "at": "emboscadas@100"}
+    ]},
+    {"t": "Tudo com aquela@104", "tipo": "cheio", "quadro": "p2-03", "kicker": "Hillcrest", "zoom": "dir", "transicao": "whip"},
+    {"t": "No hospital, ela encurrala@107", "tipo": "elenco", "titulo": "No hospital", "fundo": "p3-10", "cards": [{"quadro": "rosto-nora", "nome": "NORA", "sub": "conhecia Abby"}]},
+    {"t": "A perseguição cai@111", "tipo": "cheio", "quadro": "p3-12", "kicker": "Área de esporos", "zoom": "in", "tom": "frio", "transicao": "fade"},
+    {"t": "E aí, pra arrancar@114", "tipo": "impacto", "fundo": "p1-13", "linhas": [{"txt": "Ellie cruza"}, {"txt": "*uma linha*.", "at": "uma linha@115"}], "tom": "sangue"},
+    {"t": "Quando volta pro teatro@118", "tipo": "quadro", "quadro": "p2-01", "kicker": "Teatro · a base", "titulo": "Ela tá *diferente*", "lado": "dir"},
+    {"t": "Tremendo@121", "tipo": "lista", "estilo": "palavras", "fundo": "p2-02", "itens": [
+      {"txt": "Tremendo.", "at": "Tremendo@121"}, {"txt": "Suja.", "at": "Suja@121"}, {"txt": "Silêncio.", "at": "Silêncio pesado@121"}
+    ]},
+    {"t": "Dia 2, ela segue@126", "tipo": "dia", "num": "2", "fundo": "p2-08"},
+    {"t": "atrás de Owen e Mel@128", "tipo": "quadro", "quadro": "p2-08", "kicker": "O aquário", "titulo": "Atrás de *Owen e Mel*", "lado": "esq"},
+    {"t": "Não tá. E Ellie@131", "tipo": "duo", "quadros": ["p2-09", "p2-10"], "rotulos": ["Owen", "Mel"], "transicao": "corte"},
+    {"t": "mata os dois@132", "tipo": "cheio", "quadro": "p2-12", "kicker": "Em desespero", "tremor": true, "transicao": "flash", "tom": "sangue"},
+    {"t": "Descobre tarde@135", "tipo": "quadro", "quadro": "p2-13", "titulo": "Mel *tava grávida*.", "lado": "dir", "zoom": "in", "transicao": "fade"},
+    {"t": "Esse é o jogo@138", "tipo": "quadro", "quadro": "p2-15", "titulo": "O jogo esfrega *o espelho* na nossa cara", "lado": "esq", "zoom": "in"},
+    {"t": "Dia 3, Jesse@142", "tipo": "dia", "num": "3", "fundo": "p2-04"},
+    {"t": "Tommy já tava@144", "tipo": "quadro", "quadro": "p2-06", "nome": "TOMMY", "funcao": "caçando os mesmos alvos", "lado": "dir"},
+    {"t": "Eles tentam tirar@147", "tipo": "quadro", "quadro": "p2-16", "titulo": "Mas ela não *se tira de dentro de si*", "lado": "esq"},
+    {"t": "O teatro parece@152", "tipo": "cheio", "quadro": "p4-07", "titulo": "O teatro parece *um abrigo*…", "zoom": "in", "tom": "frio"},
+    {"t": "Abby chegou@156", "tipo": "cheio", "quadro": "p2-17", "titulo": "*ABBY CHEGOU.*", "tremor": true, "transicao": "flash", "zoom": "dir"},
+    {"t": "E a gente acha@160", "tipo": "impacto", "fundo": "p2-17", "linhas": [{"txt": "E a gente acha que acabou."}, {"txt": "Só que… *pausa*.", "at": "Só que@161"}], "congela": true},
+    {"t": "O jogo vira a mesa@163", "tipo": "impacto", "linhas": [{"txt": "O jogo *vira a mesa*."}], "gira": true, "transicao": "corte"},
+
+    {"t": "Agora, a gente vive@164", "tipo": "capitulo", "num": "03", "nome": "ABBY", "sub": "A mesma Seattle, pelos olhos dela", "fundo": "p3-02"},
+    {"t": "Abby não caiu@168", "tipo": "quadro", "quadro": "p3-02", "titulo": "Abby não caiu do céu *como vilã*", "lado": "dir"},
+    {"t": "O pai dela@170", "tipo": "quadro", "quadro": "p3-04", "kicker": "O pai", "titulo": "O cirurgião dos *Vaga-Lumes*", "lado": "esq", "zoom": "in"},
+    {"t": "Joel matou ele@174", "tipo": "cheio", "quadro": "p1-03", "titulo": "Joel matou ele *no hospital*.", "tom": "sangue", "transicao": "flash"},
+    {"t": "A motivação dela@176", "tipo": "duo", "quadros": ["p1-05", "p3-02"], "rotulos": ["Joel", "Abby"], "titulo": "O mesmo *amor torto*", "transicao": "fade"},
+    {"t": "Vingança embrulhada@180", "tipo": "citacao", "fundo": "p3-04", "txt": "Vingança embrulhada em *luto*."},
+    {"t": "Abby é do WLF@182", "tipo": "quadro", "quadro": "p3-03", "kicker": "WLF · treinada", "titulo": "Dura por fora, *quebrada por dentro*", "lado": "dir"},
+    {"t": "Tem laços@186", "tipo": "elenco", "titulo": "Os laços de Abby", "fundo": "p3-05", "cards": [
+      {"quadro": "rosto-owen", "nome": "OWEN", "sub": "ex-namorado idealista", "at": "Owen, ex-namorado@186"},
+      {"quadro": "rosto-mel", "nome": "MEL", "sub": "companheira médica", "at": "Mel, companheira@186"},
+      {"quadro": "rosto-manny", "nome": "MANNY", "sub": "amigo de guerra", "at": "Manny, amigo@186"}
+    ]},
+    {"t": "Mas quando o jogo@192", "tipo": "impacto", "fundo": "p3-08", "linhas": [{"txt": "Mas o jogo mostra outra coisa:"}, {"txt": "*ESCOLHA.*", "at": "escolha@194", "grande": true}]},
+    {"t": "Numa incursão@196", "tipo": "quadro", "quadro": "p3-07", "nome": "YARA & LEV", "funcao": "irmãos Serafitas · iam ser executados", "lado": "dir"},
+    {"t": "Ali nasce@201", "tipo": "quadro", "quadro": "p3-08", "titulo": "Ali nasce *a rachadura*.", "lado": "esq", "zoom": "in"},
+    {"t": "Abby começa a cuidar@203", "tipo": "quadro", "quadro": "p3-05", "kicker": "O aquário", "titulo": "O refúgio com *Owen e Mel*", "lado": "dir"},
+    {"t": "busca remédio@207", "tipo": "quadro", "quadro": "p3-10", "kicker": "Hospital do WLF", "titulo": "Busca *remédio*", "lado": "esq", "transicao": "empurra"},
+    {"t": "escolta no meio@208", "tipo": "cheio", "quadro": "p3-11", "kicker": "Assobios no escuro", "zoom": "esq", "tom": "frio"},
+    {"t": "E a gente, que@211", "tipo": "quadro", "quadro": "p3-15", "titulo": "Humanidade onde antes *só tinha raiva*", "lado": "dir", "zoom": "in", "transicao": "fade"},
+    {"t": "Lev decide voltar@215", "tipo": "quadro", "quadro": "p3-06", "kicker": "Lev", "titulo": "Volta pra falar *com a mãe*", "lado": "esq"},
+    {"t": "O WLF invade@220", "tipo": "cheio", "quadro": "p4-01", "titulo": "A ilha vira *inferno*", "tremor": true, "zoom": "in", "tom": "sangue", "transicao": "flash"},
+    {"t": "No escape, Yara@227", "tipo": "cheio", "quadro": "p4-02", "titulo": "Yara salva os dois… *pagando com a vida*.", "zoom": "lento", "transicao": "fade"},
+    {"t": "Abby volta pro aquário@232", "tipo": "quadro", "quadro": "p4-04", "titulo": "De volta *ao aquário*", "lado": "dir"},
+    {"t": "Owen e Mel mortos@234", "tipo": "cheio", "quadro": "p4-05", "zoom": "lento", "tom": "frio", "transicao": "corte"},
+    {"t": "A mesma dor@236", "tipo": "duo", "quadros": ["p1-12", "p4-05"], "rotulos": ["Ellie", "Abby"], "titulo": "A *mesma* dor", "transicao": "fade"},
+    {"t": "E é aqui que@239", "tipo": "impacto", "fundo": "p4-07", "linhas": [{"txt": "Os dois rios"}, {"txt": "*se encontram*.", "at": "se encontram@240"}]},
+    {"t": "Abby segue pro teatro@241", "tipo": "cheio", "quadro": "p4-07", "zoom": "in", "transicao": "whip"},
+    {"t": "A cena que a gente viu@243", "tipo": "quadro", "quadro": "p4-08", "titulo": "A cena *se fecha inteira*", "lado": "esq"},
+    {"t": "Abby derruba Ellie@247", "tipo": "cheio", "quadro": "p4-09", "tremor": true, "zoom": "in", "transicao": "flash"},
+    {"t": "só para quando Lev@249", "tipo": "quadro", "quadro": "p4-10", "titulo": "Só para quando *Lev pede*", "lado": "dir"},
+    {"t": "E ela poupa@251", "tipo": "quadro", "quadro": "p4-11", "titulo": "E poupa as duas…", "lado": "esq", "zoom": "in"},
+    {"t": "Não me procurem@253", "tipo": "citacao", "fundo": "p4-11", "txt": "Não me procurem *mais*.", "autor": "Abby"},
+    {"t": "O ciclo poderia@255", "tipo": "impacto", "fundo": "p4-11", "linhas": [{"txt": "O ciclo poderia ter *parado ali*."}], "transicao": "fade"},
+    {"t": "Mas trauma não@257", "tipo": "impacto", "linhas": [{"txt": "Mas trauma não é"}, {"txt": "*botão de desligar*.", "at": "botão de desligar@258"}]},
+
+    {"t": "E aí vem a parte@259", "tipo": "impacto", "fundo": "p4-12", "linhas": [{"txt": "E aí vem a parte"}, {"txt": "que *mais dói*.", "at": "que mais dói@260"}], "transicao": "fade"},
+    {"t": "Tempo depois@261", "tipo": "capitulo", "num": "04", "nome": "A FAZENDA", "sub": "Uma paz que não cura", "fundo": "p4-12"},
+    {"t": "Ellie, Dina e o bebê@263", "tipo": "quadro", "quadro": "p4-13", "kicker": "Sol · ovelhas · paz", "titulo": "Ellie, Dina *e o bebê JJ*", "lado": "dir", "tom": "quente"},
+    {"t": "Só que Ellie não@268", "tipo": "quadro", "quadro": "p4-14", "titulo": "Ellie *não consegue*.", "lado": "esq", "zoom": "in"},
+    {"t": "Ela congela@273", "tipo": "cheio", "quadro": "p1-02", "kicker": "Os dedos tremem", "zoom": "lento", "tom": "frio"},
+    {"t": "O passado não soltou@276", "tipo": "impacto", "fundo": "p4-14", "linhas": [{"txt": "O passado *não soltou*."}]},
+    {"t": "Tommy aparece@278", "tipo": "quadro", "quadro": "p2-06", "nome": "TOMMY", "funcao": "mancando · um olho ferido", "lado": "dir", "tom": "frio"},
+    {"t": "Diz que achou@280", "tipo": "cheio", "quadro": "p4-16", "kicker": "A pista", "titulo": "*Santa Bárbara*", "zoom": "dir"},
+    {"t": "Dina implora@285", "tipo": "quadro", "quadro": "p1-14", "titulo": "Dina *implora*.", "lado": "esq"},
+    {"t": "Ellie promete@286", "tipo": "quadro", "quadro": "p4-15", "titulo": "Ellie promete… *e quebra a promessa*.", "lado": "dir", "zoom": "in"},
+
+    {"t": "Santa Bárbara tem@289", "tipo": "capitulo", "num": "05", "nome": "SANTA BÁRBARA", "sub": "Sol lá fora, frio na alma", "fundo": "p5-01"},
+    {"t": "Ellie cai numa rede@292", "tipo": "quadro", "quadro": "p5-02", "nome": "RATTLERS", "funcao": "rede de escravistas", "lado": "dir", "tom": "sangue"},
+    {"t": "Descobre que Abby@295", "tipo": "cheio", "quadro": "p5-03", "kicker": "Capturados", "zoom": "lento", "tom": "frio"},
+    {"t": "Vai até a praia@298", "tipo": "quadro", "quadro": "p5-04", "titulo": "Torturados, *amarrados em postes*", "lado": "esq", "zoom": "in"},
+    {"t": "Ellie corta as cordas@305", "tipo": "quadro", "quadro": "p5-05", "titulo": "Ellie *corta as cordas*…", "lado": "dir", "transicao": "empurra"},
+    {"t": "e ainda assim@307", "tipo": "cheio", "quadro": "p5-06", "titulo": "…e ainda assim *exige uma luta*.", "zoom": "in", "tom": "sangue", "transicao": "flash"},
+    {"t": "Na água escura@309", "tipo": "cheio", "quadro": "p5-07", "tremor": true, "zoom": "esq", "transicao": "whip"},
+    {"t": "Abby morde@313", "tipo": "cheio", "quadro": "p5-08", "tremor": true, "zoom": "in", "tom": "sangue", "transicao": "flash"},
+    {"t": "Ellie vence@315", "tipo": "cheio", "quadro": "p5-09", "zoom": "in", "transicao": "flash"},
+    {"t": "e para@316", "tipo": "impacto", "linhas": [{"txt": "…e *para*."}], "congela": true, "transicao": "corte"},
+    {"t": "Uma memória de Joel@317", "tipo": "cheio", "quadro": "p5-10", "kicker": "Uma memória", "titulo": "Joel, *na varanda*", "zoom": "lento", "tom": "quente", "transicao": "fade"},
+    {"t": "O amor que restou@322", "tipo": "citacao", "fundo": "p5-10", "txt": "O amor que restou pesa mais que *a vingança que sobrou*."},
+    {"t": "Ela solta Abby@326", "tipo": "impacto", "fundo": "p5-11", "linhas": [{"txt": "*“Vai.”*", "at": "Vai@327", "grande": true}]},
+    {"t": "Abby pega Lev@328", "tipo": "cheio", "quadro": "p5-11", "titulo": "A maré leva *a guerra embora*.", "zoom": "dir", "transicao": "fade"},
+    {"t": "Ellie volta pra fazenda@332", "tipo": "cheio", "quadro": "p5-12", "titulo": "*Vazia.*", "zoom": "lento", "tom": "frio", "transicao": "fade"},
+    {"t": "Dina e JJ@335", "tipo": "quadro", "quadro": "p5-13", "titulo": "Dina e JJ *se foram*.", "lado": "esq", "zoom": "in"},
+    {"t": "Ela tenta tocar@336", "tipo": "quadro", "quadro": "p5-14", "kicker": "Faltam dois dedos", "titulo": "E *não consegue*.", "lado": "dir", "zoom": "in"},
+    {"t": "Falta o tempo@340", "tipo": "impacto", "fundo": "p5-14", "linhas": [{"txt": "Falta o tempo que ela"}, {"txt": "*jogou fora*.", "at": "jogou fora@341"}]},
+    {"t": "Ela encosta@342", "tipo": "cheio", "quadro": "p5-15", "titulo": "Sem olhar *pra trás*.", "zoom": "lento", "transicao": "fade", "escurece": true},
+
+    {"t": 349.6, "tipo": "capitulo", "num": "06", "nome": "O QUE FICA", "sub": "Por que essa história incomoda", "fundo": "p5-15"},
+    {"t": "Quer que você entenda@352", "tipo": "impacto", "linhas": [{"txt": "Não quer que você vença."}, {"txt": "Quer que você *entenda*.", "at": "Quer que você entenda@352"}]},
+    {"t": "E isso é mais difícil@353", "tipo": "impacto", "fundo": "p3-14", "linhas": [{"txt": "Mais difícil que"}, {"txt": "*qualquer chefe final*.", "at": "qualquer chefe@354"}]},
+    {"t": "A gente entra gritando@356", "tipo": "versus", "a": "VINGANÇA!", "b": "E AGORA?", "at_b": "E agora@359", "rotulo_a": "a gente entra", "rotulo_b": "a gente sai"},
+    {"t": "Porque quando você entende@360", "tipo": "duo", "quadros": ["p3-02", "p1-13"], "rotulos": ["Abby", "Ellie"], "titulo": "Entender Abby *muda Ellie*", "transicao": "fade"},
+    {"t": "É desconfortável@365", "tipo": "lista", "estilo": "palavras", "fundo": "p4-08", "itens": [
+      {"txt": "Desconfortável.", "at": "É desconfortável@365"}, {"txt": "Proposital.", "at": "É proposital@365"}, {"txt": "Poderoso.", "at": "E é poderoso@366"}
+    ]},
+    {"t": "Tem que dar o braço@369", "tipo": "impacto", "linhas": [{"txt": "Uma história"}, {"txt": "*corajosa*.", "at": "é uma história corajosa@370", "grande": true}]},
+    {"t": "Não por matar@372", "tipo": "impacto", "fundo": "p3-02", "linhas": [{"txt": "Não por matar um personagem importante…"}, {"txt": "…mas por nos fazer *viver com quem fez isso*.", "at": "Mas por colocar@374"}]},
+    {"t": "Não perdoar@379", "tipo": "lista", "estilo": "palavras", "fundo": "p1-13", "itens": [
+      {"txt": "Não perdoar.", "at": "Não perdoar@379"}, {"txt": "Sentir.", "at": "Sentir@381"}, {"txt": "Ver.", "at": "Ver@382"}, {"txt": "Decidir quem você quer ser.", "at": "E decidir@382"}
+    ]},
+    {"t": "E tecnicamente@385", "tipo": "impacto", "linhas": [{"txt": "E tecnicamente…"}, {"txt": "*nú.*", "at": "nú@387", "grande": true}]},
+    {"t": "A cidade de Seattle@388", "tipo": "cheio", "quadro": "p3-11", "titulo": "Seattle *respira*", "zoom": "dir", "transicao": "whip"},
+    {"t": "A chuva pesa@390", "tipo": "cheio", "quadro": "p4-03", "titulo": "A chuva *pesa*", "zoom": "in", "transicao": "corte"},
+    {"t": "o violão dói@392", "tipo": "cheio", "quadro": "p5-14", "titulo": "O violão *dói*", "zoom": "in", "transicao": "corte"},
+    {"t": "Cada canto tem@393", "tipo": "cheio", "quadro": "p3-13", "kicker": "Narrativa ambiental", "zoom": "esq", "transicao": "fade"},
+    {"t": "E os detalhes@395", "tipo": "lista", "estilo": "tags", "titulo": "Os detalhes contam", "fundo": "p3-16", "itens": [
+      {"txt": "Uma piada ruim no diário", "at": "uma piada ruim@396"}, {"txt": "Um brinquedo no aquário", "at": "um brinquedo@398"}, {"txt": "Uma carta no esgoto", "at": "uma carta@400"}
+    ]},
+    {"t": "contam tanto@401", "tipo": "impacto", "fundo": "p3-16", "linhas": [{"txt": "…tanto quanto *um tiro*."}], "tremor": true},
+
+    {"t": "Mas vamos fechar@403", "tipo": "capitulo", "num": "07", "nome": "BASTIDORES", "sub": "O que rolou fora da tela", "fundo": "p5-16"},
+    {"t": "Agora, o que aconteceu@409", "tipo": "impacto", "linhas": [{"txt": "O que aconteceu por trás…"}, {"txt": "…é *tão pesado quanto*.", "at": "é tão pesado@411"}]},
+    {"t": "Primeiro@413", "tipo": "numero", "kicker": "Acessibilidade", "fundo": "p5-16", "valor": 60, "prefixo": "", "sufixo": "+", "rotulo": "opções para o máximo de gente jogar", "at_valor": "São mais de@416"},
+    {"t": "leitor de tela@421", "tipo": "lista", "estilo": "tags", "titulo": "Acessibilidade", "fundo": "p5-16", "itens": [
+      {"txt": "Leitor de tela", "at": "leitor de tela@421"}, {"txt": "Navegação por áudio 3D", "at": "navegação por áudio@422"},
+      {"txt": "Alto contraste", "at": "alto contraste@424"}, {"txt": "Assistência de mira", "at": "assistência de mira@425"},
+      {"txt": "Controles personalizáveis", "at": "personalização fina@427"}
+    ]},
+    {"t": "O reconhecimento foi gigante@429", "tipo": "numero", "kicker": "Prêmio", "texto": "INOVAÇÃO EM ACESSIBILIDADE", "rotulo": "reconhecimento específico — e merecido", "fundo": "p5-16"},
+    {"t": "Vendas@435", "tipo": "numero", "kicker": "Vendas", "fundo": "p3-03", "valor": 4, "sufixo": " mi", "rotulo": "de cópias até o primeiro fim de semana", "at_valor": "mais de quatro milhões@436"},
+    {"t": "O lançamento quebrou@440", "tipo": "numero", "kicker": "Lançamento", "fundo": "p1-16", "texto": "RECORDE", "rotulo": "exclusivo de PlayStation 4 na época"},
+    {"t": "Pra um jogo que divide@443", "tipo": "impacto", "linhas": [{"txt": "Divide opinião…"}, {"txt": "…e mesmo assim, *impacto gigante*.", "at": "isso diz muito@446"}]},
+    {"t": "no The Game Awards@450", "tipo": "numero", "kicker": "The Game Awards", "texto": "JOGO DO ANO", "rotulo": "e um caminhão de troféus na mesma noite — recorde do evento", "fundo": "p5-16"},
+    {"t": "Amor e polêmica@458", "tipo": "versus", "a": "AMOR", "b": "POLÊMICA", "at_b": "polêmica@458", "rotulo_a": "andaram", "rotulo_b": "juntos"},
+    {"t": "Na escrita@463", "tipo": "elenco", "titulo": "Na escrita", "fundo": "p3-17", "cards": [
+      {"nome": "NEIL DRUCKMANN", "sub": "direção e roteiro", "at": "Neil Druckmann@463"},
+      {"nome": "HALLEY GROSS", "sub": "roteiro · veio das séries de TV", "at": "Halley Gross@464"}
+    ]},
+    {"t": "Dá pra sentir o toque@467", "tipo": "lista", "estilo": "tags", "titulo": "TV de prestígio", "fundo": "p3-17", "itens": [
+      {"txt": "Pontos de vista alternados", "at": "alternância de pontos@471"}, {"txt": "Ritmo de temporada", "at": "ritmo de temporada@471"},
+      {"txt": "Cara de final de episódio", "at": "cenas que parecem@474"}
+    ]},
+    {"t": "E a Abby, complexa@477", "tipo": "quadro", "quadro": "p3-02", "titulo": "Abby: complexa *de propósito*", "lado": "dir", "zoom": "in"},
+    {"t": "E aquele detalhe@482", "tipo": "impacto", "linhas": [{"txt": "O detalhe que muda tudo:"}, {"txt": "*A CORDA.*", "at": "a corda@485", "grande": true}]},
+    {"t": "A tecnologia de corda@486", "tipo": "cheio", "quadro": "p3-11", "kicker": "Física de cordas e cabos", "titulo": "Um pequeno *monstro de física*", "zoom": "dir"},
+    {"t": "Parece bobo@493", "tipo": "impacto", "fundo": "p3-11", "linhas": [{"txt": "Parece bobo…"}, {"txt": "…até abrir o *design*.", "at": "até você ver@494"}]},
+    {"t": "quando Ellie puxa@499", "tipo": "lista", "estilo": "palavras", "fundo": "p3-11", "itens": [
+      {"txt": "Puxa.", "at": "puxa@499"}, {"txt": "Apoia.", "at": "apoia@499"}, {"txt": "Escala.", "at": "escala@500"}
+    ]},
+
+    {"t": "No fim das contas@502", "tipo": "impacto", "fundo": "p5-15", "linhas": [{"txt": "Não é pra *confortar*."}, {"txt": "É pra *confrontar*.", "at": "É pra confrontar@506", "grande": true}]},
+    {"t": "A pergunta que fica@508", "tipo": "versus", "a": "Quem tava certo?", "b": "O que restou de mim?", "at_b": "É o que restou@510", "risca_a": true, "rotulo_a": "não é", "rotulo_b": "é"},
+    {"t": "Se um jogo consegue@514", "tipo": "cheio", "quadro": "p5-15", "titulo": "Ele já venceu *de outro jeito*.", "zoom": "lento", "transicao": "fade"},
+    {"t": "Se essa história@520", "tipo": "cta", "at_inscreve": "se inscreve@521", "at_sino": "ativa as notificações@524"},
+    {"t": "E agora, qual assunto@530", "tipo": "proximos", "cards": [
+      {"txt": "The Last of Us Parte I", "at": "Parte I@532"}, {"txt": "Ghost of Tsushima", "at": "Ghost of Tsushima@532"}, {"txt": "Resident Evil 4 Remake", "at": "remake@534"}
+    ]},
+    {"t": "Pronto! Tá resumido@537", "tipo": "fim", "txt": "Tá resumido *o trem*."}
+  ]
+}
