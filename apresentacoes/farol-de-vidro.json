@@ -1,0 +1,228 @@
+{
+ "name": "A Academia do Farol de Vidro",
+ "footerText": "A Academia do Farol de Vidro",
+ "updatedAt": 1797176434432,
+ "motion": "cinematografico",
+ "trDur": "lenta",
+ "theme": {
+  "preset": "aurora",
+  "bg": "#071018",
+  "surface": "#10202b",
+  "accent": "#f2b65a",
+  "alert": "#ff8f6b",
+  "ok": "#62d6c4",
+  "title": "#fff8ea",
+  "text": "#e4ecec",
+  "muted": "#93aab0",
+  "fontDisplay": "Fraunces",
+  "fontBody": "Manrope",
+  "background": "vagalumes",
+  "shape": "soft",
+  "cards": "vidro"
+ },
+ "slides": [
+  {
+   "id": "s1",
+   "t": "particulas3d",
+   "d": {
+    "word": "FAROL",
+    "shape": "onda",
+    "kicker": "Uma história original",
+    "title": "A Academia do *Farol de Vidro*",
+    "lead": "Onde a luz se aprende com as mãos e o mar corrige a lição."
+   },
+   "notes": "Deixe as partículas formarem a palavra antes de falar."
+  },
+  {
+   "id": "s2",
+   "t": "destaque",
+   "d": {
+    "kicker": "O mundo",
+    "title": "Toda luz que se apaga\n*vai parar em algum lugar*",
+    "lead": "Na ilha de Sargaço, ela escorre para o mar. A Academia existe para recolhê-la antes que a maré a leve."
+   },
+   "notes": "Apresente a regra central do mundo: luz perdida é matéria-prima.",
+   "tr": "luz"
+  },
+  {
+   "id": "s3",
+   "t": "cartoes",
+   "d": {
+    "kicker": "Como a magia funciona",
+    "title": "Três regras, *nenhum atalho*",
+    "numbered": true,
+    "cards": [
+     {
+      "icon": "ideia",
+      "label": "Colher",
+      "title": "Luz tem origem",
+      "text": "Cada clarão guarda a lembrança de quem o acendeu."
+     },
+     {
+      "icon": "engrenagem",
+      "label": "Moldar",
+      "title": "Vidro tem memória",
+      "text": "A luz só obedece dentro de uma peça soprada à mão."
+     },
+     {
+      "icon": "relogio",
+      "label": "Devolver",
+      "title": "Empréstimo tem prazo",
+      "text": "O que não volta até a maré alta cobra uma lembrança sua."
+     }
+    ]
+   },
+   "notes": "A terceira regra é o motor do conflito."
+  },
+  {
+   "id": "s4",
+   "t": "vidros",
+   "d": {
+    "kicker": "A Academia",
+    "title": "Os três *ofícios* do farol",
+    "cards": [
+     {
+      "label": "Fornalha",
+      "title": "Sopradores",
+      "text": "Criam as peças que prendem, dobram e guardam a luz."
+     },
+     {
+      "label": "Cais",
+      "title": "Mareantes",
+      "text": "Saem à noite para recolher clarões à deriva."
+     },
+     {
+      "label": "Mirante",
+      "title": "Cartógrafos",
+      "text": "Desenham mapas de onde a luz ainda vai cair."
+     }
+    ]
+   },
+   "notes": "Todo aprendiz passa pelos três ofícios."
+  },
+  {
+   "id": "s5",
+   "t": "equipe",
+   "d": {
+    "kicker": "Personagens",
+    "title": "Quem mantém o farol *aceso*",
+    "people": [
+     {
+      "name": "Jandira Solano",
+      "role": "Aprendiz, filha de mecânica de barcos"
+     },
+     {
+      "name": "Teo Quaresma",
+      "role": "Cartógrafo que tem medo do mar"
+     },
+     {
+      "name": "Nilo Abrantes",
+      "role": "Soprador que já esqueceu o próprio irmão"
+     },
+     {
+      "name": "Mestra Odete Brum",
+      "role": "Faroleira e guardiã dos empréstimos"
+     }
+    ]
+   },
+   "notes": "Jandira conserta o que os outros descartam."
+  },
+  {
+   "id": "s6",
+   "t": "jornada",
+   "d": {
+    "kicker": "A história",
+    "title": "Uma noite *sem maré*",
+    "steps": [
+     {
+      "when": "Chegada",
+      "title": "O barco errado",
+      "text": "Jandira vem consertar um motor e ouve o vidro cantar."
+     },
+     {
+      "when": "Outono",
+      "title": "A primeira peça",
+      "text": "Ela sopra uma lente torta que mostra luzes esquecidas."
+     },
+     {
+      "when": "Inverno",
+      "title": "O mar para",
+      "text": "Sem maré, nada pode ser devolvido. As lembranças somem."
+     },
+     {
+      "when": "Última noite",
+      "title": "O fundo do farol",
+      "text": "Lá embaixo, alguém guarda luz há cem anos."
+     }
+    ]
+   },
+   "notes": "Pare em cada marco.",
+   "tr": "portal"
+  },
+  {
+   "id": "s7",
+   "t": "comparacao",
+   "d": {
+    "kicker": "O conflito",
+    "title": "Guardar a luz ou *deixá-la ir*?",
+    "leftTitle": "O Colecionador",
+    "left": [
+     "Nenhuma luz deve se perder",
+     "O passado merece ser preservado",
+     "O mar parado é um preço justo"
+    ],
+    "rightTitle": "Jandira",
+    "right": [
+     "Luz presa vira sombra",
+     "Lembrar também é soltar",
+     "O mar precisa voltar a andar"
+    ]
+   },
+   "notes": "O antagonista tem um motivo compreensível."
+  },
+  {
+   "id": "s8",
+   "t": "citacao",
+   "d": {
+    "quote": "Conserto não é voltar a ser como era. É voltar a *funcionar*.",
+    "author": "Jandira Solano",
+    "role": "Aprendiz do Farol de Vidro"
+   },
+   "notes": "Faça uma pausa depois da frase.",
+   "tr": "fade"
+  },
+  {
+   "id": "s9",
+   "t": "tunel3d",
+   "d": {
+    "style": "estrelas",
+    "kicker": "Último capítulo",
+    "title": "Descer é o único jeito\nde *acender*",
+    "lead": "Cento e doze degraus abaixo do nível do mar."
+   },
+   "notes": "Deixe o túnel desacelerar sozinho."
+  },
+  {
+   "id": "s10",
+   "t": "encerramento",
+   "d": {
+    "kicker": "A Academia do Farol de Vidro",
+    "title": "A maré volta.\n*E você, o que devolveria?*",
+    "bullets": [
+     "Um mundo em que a luz tem dono",
+     "Uma heroína que conserta",
+     "Uma escolha sem resposta fácil"
+    ],
+    "nextTitle": "Próximas histórias",
+    "next": [
+     "O mapa que Teo não mostrou",
+     "O irmão de Nilo",
+     "A segunda ilha"
+    ],
+    "closing": "Apague a luz devagar."
+   },
+   "notes": "Encerre com a pergunta.",
+   "tr": "luz"
+  }
+ ]
+}
